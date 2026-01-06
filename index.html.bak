@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlas Games Moroccan Made</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .hero-overlay {
+            background: linear-gradient(135deg, rgba(0,0,0,0.7) 0%, rgba(101,67,33,0.5) 100%);
+        }
+        .game-card {
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .game-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .game-image {
+            transition: transform 0.3s ease;
+        }
+        .game-card:hover .game-image {
+            transform: scale(1.05);
+        }
+        .category-btn {
+            transition: all 0.2s ease;
+        }
+        .category-btn.active {
+            background-color: #9F7A34;
+            color: white;
+        }
+        .game-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.95);
+            z-index: 100;
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .game-frame {
+            width: 90%;
+            height: 80%;
+            max-width: 1000px;
+            max-height: 700px;
+            border-radius: 8px;
+            border: 2px solid #9F7A34;
+        }
+        .moroccan-pattern {
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><path fill="%239F7A34" fill-opacity="0.1" d="M50,0 C77.6,0 100,22.4 100,50 C100,77.6 77.6,100 50,100 C22.4,100 0,77.6 0,50 C0,22.4 22.4,0 50,0 Z M50,20 C63.3,20 75,31.7 75,45 C75,58.3 63.3,70 50,70 C36.7,70 25,58.3 25,45 C25,31.7 36.7,20 50,20 Z"/></svg>');
+            background-size: 100px;
+        }
+        .footer-pattern {
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><path fill="%239F7A34" fill-opacity="0.1" d="M0,0 L100,0 L100,100 L0,100 Z M20,20 L80,20 L80,80 L20,80 Z M40,40 L60,40 L60,60 L40,60 Z"/></svg>');
+            background-size: 100px;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header with Centered Logo -->
+
+
+    <!-- Hero Section with Moroccan Background -->
+    <section class="relative h-[90vh] w-full overflow-hidden">
+        <img src='x.jpg' 
+             alt='Moroccan background' 
+             class="absolute inset-0 w-full h-full object-cover z-0" />
+        <div class="absolute inset-0 hero-overlay z-10"></div>
+
+        <div class="relative z-20 h-full flex flex-col justify-center items-center text-center px-6 text-white">
+		
+            <h1 class="text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight drop-shadow-lg">
+               Made in Morocco
+            </h1>
+            <p class="text-xl sm:text-2xl md:text-3xl font-light mt-4 opacity-90 max-w-2xl">
+              AtlaStudio - Built for the World
+            </p>
+            <div class="mt-8">
+                <a href="#games" class="bg-[#9F7A34] hover:bg-[#8A6B2F] text-white font-semibold py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg">
+                    Discover Our Games
+                    <i class="fas fa-chevron-down ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Games Section -->
+    <section id="games" class="py-16 px-6 moroccan-pattern">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl sm:text-4xl font-bold text-gray-800 mb-2">Our Premium Collection</h2>
+                <div class="w-24 h-1 bg-[#9F7A34] mx-auto"></div>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">
+                    Experience the finest selection of games crafted with Moroccan artistry and global appeal
+                </p>
+            </div>
+
+<!-- 
+Category Filters
+<div class="flex flex-wrap justify-center gap-3 mb-8">
+    <button class="category-btn active px-4 py-2 rounded-full bg-[#9F7A34] text-white" data-category="all">
+        All Games
+    </button>
+    <button class="category-btn px-4 py-2 rounded-full bg-gray-100 hover:bg-gray-200" data-category="popular">
+        Most Popular
+    </button>
+    <button class="category-btn px-4 py-2 rounded-full bg-gray-100 hover:bg-gray-200" data-category="new">
+        New Releases
+    </button>
+    <button class="category-btn px-4 py-2 rounded-full bg-gray-100 hover:bg-gray-200" data-category="action">
+        Action
+    </button>
+    <button class="category-btn px-4 py-2 rounded-full bg-gray-100 hover:bg-gray-200" data-category="adventure">
+        Adventure
+    </button>
+</div>
+-->
+
+
+            <!-- Games Grid -->
+            <div class="grid gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+                <!-- Game Card 1 -->
+                <div class="game-card bg-white rounded-xl overflow-hidden cursor-pointer"
+                     data-src="https://html5.gamemonetize.co/oji90grq85kk23u71w8sw9hetafysnvd/"
+                     data-categories="popular new action">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://img.gamemonetize.com/oji90grq85kk23u71w8sw9hetafysnvd/512x384.jpg"
+                             alt="Epic Adventure" class="w-full h-full object-cover game-image">
+                        <div class="absolute top-2 left-2 bg-[#e30447] text-white text-xs font-bold px-2 py-1 rounded">
+                            NEW
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-800 truncate">Tile Connect Club</h3>
+                        <div class="flex justify-between items-center mt-2">
+                            <span class="text-gray-500 text-sm">Puzzle</span>
+                            <div class="flex items-center">
+                                <span class="text-[#9F7A34] text-sm font-medium mr-1">4.4</span>
+                                <i class="fas fa-star text-[#9F7A34] text-xs"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 2 -->
+                <div class="game-card bg-white rounded-xl overflow-hidden cursor-pointer"
+                     data-src="https://html5.gamemonetize.co/m84en44qjczb1b5846pzll223s40kar7/"
+                     data-categories="popular adventure">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://img.gamemonetize.com/m84en44qjczb1b5846pzll223s40kar7/512x384.jpg"
+                             alt="Thief Puzzle Online" class="w-full h-full object-cover game-image">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-800 truncate">Geometry Dash Unblocked </h3>
+                        <div class="flex justify-between items-center mt-2">
+                            <span class="text-gray-500 text-sm">Casual</span>
+                            <div class="flex items-center">
+                                <span class="text-[#9F7A34] text-sm font-medium mr-1">5.0</span>
+                                <i class="fas fa-star text-[#9F7A34] text-xs"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 3 -->
+                <div class="game-card bg-white rounded-xl overflow-hidden cursor-pointer"
+                     data-src="https://html5.gamemonetize.co/pl9yv2ibfwmnm2crsu9a0tz401s1vqzz/"
+                     data-categories="new action">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://img.gamemonetize.com/pl9yv2ibfwmnm2crsu9a0tz401s1vqzz/512x384.jpg"
+                             alt="Rally Point 3" class="w-full h-full object-cover game-image">
+                        <div class="absolute top-2 left-2 bg-[#e30447] text-white text-xs font-bold px-2 py-1 rounded">
+                            NEW
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-800 truncate">Crazy Bus Car Jam Parking</h3>
+                        <div class="flex justify-between items-center mt-2">
+                            <span class="text-gray-500 text-sm">Hyper Casual</span>
+                            <div class="flex items-center">
+                                <span class="text-[#9F7A34] text-sm font-medium mr-1">4.8</span>
+                                <i class="fas fa-star text-[#9F7A34] text-xs"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 4 -->
+                <div class="game-card bg-white rounded-xl overflow-hidden cursor-pointer"
+                     data-src="https://html5.gamemonetize.co/7hb99cxugmjrazfqlythunduyx1ciek9/"
+                     data-categories="popular action">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://img.gamemonetize.com/7hb99cxugmjrazfqlythunduyx1ciek9/512x384.jpg"
+                             alt="Runner Coaster Race" class="w-full h-full object-cover game-image">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-800 truncate">Tumble Boat</h3>
+                        <div class="flex justify-between items-center mt-2">
+                            <span class="text-gray-500 text-sm">Hyper Casual</span>
+                            <div class="flex items-center">
+                                <span class="text-[#9F7A34] text-sm font-medium mr-1">4.9</span>
+                                <i class="fas fa-star text-[#9F7A34] text-xs"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 5 -->
+                <div class="game-card bg-white rounded-xl overflow-hidden cursor-pointer"
+                     data-src="https://html5.gamemonetize.co/fxzsxwyiw3kdj5hf1dnsx6ogy52od6of/"
+                     data-categories="new adventure">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://img.gamemonetize.com/fxzsxwyiw3kdj5hf1dnsx6ogy52od6of/512x384.jpg"
+                             alt="Slap Master 3D" class="w-full h-full object-cover game-image">
+                        <div class="absolute top-2 left-2 bg-[#e30447] text-white text-xs font-bold px-2 py-1 rounded">
+                            NEW
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-800 truncate">Stickman Rescue - Draw 2 Save</h3>
+                        <div class="flex justify-between items-center mt-2">
+                            <span class="text-gray-500 text-sm">Hyper Casual</span>
+                            <div class="flex items-center">
+                                <span class="text-[#9F7A34] text-sm font-medium mr-1">5</span>
+                                <i class="fas fa-star text-[#9F7A34] text-xs"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 6 -->
+                <div class="game-card bg-white rounded-xl overflow-hidden cursor-pointer"
+                     data-src="https://html5.gamemonetize.co/xse3bphv6n0hep6k0a8u9m0oztb3ap5o/"
+                     data-categories="popular action">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://img.gamemonetize.com/xse3bphv6n0hep6k0a8u9m0oztb3ap5o/512x384.jpg"
+                             alt="Euro Champ 2024" class="w-full h-full object-cover game-image">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-800 truncate">Screw Pin Jam Puzzle</h3>
+                        <div class="flex justify-between items-center mt-2">
+                            <span class="text-gray-500 text-sm">Hybrid Casual</span>
+                            <div class="flex items-center">
+                                <span class="text-[#9F7A34] text-sm font-medium mr-1">4.8</span>
+                                <i class="fas fa-star text-[#9F7A34] text-xs"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 7 -->
+                <div class="game-card bg-white rounded-xl overflow-hidden cursor-pointer"
+                     data-src="https://html5.gamemonetize.co/6jn2zmjsqtxy1e6dwju2346nhggg3h3h/"
+                     data-categories="new adventure">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://img.gamemonetize.com/6jn2zmjsqtxy1e6dwju2346nhggg3h3h/512x384.jpg"
+                             alt="Beauty Fashion World" class="w-full h-full object-cover game-image">
+                        <div class="absolute top-2 left-2 bg-[#e30447] text-white text-xs font-bold px-2 py-1 rounded">
+                            NEW
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-800 truncate">Italian Brainrot Puzzle </h3>
+                        <div class="flex justify-between items-center mt-2">
+                            <span class="text-gray-500 text-sm">Casual</span>
+                            <div class="flex items-center">
+                                <span class="text-[#9F7A34] text-sm font-medium mr-1">4.8</span>
+                                <i class="fas fa-star text-[#9F7A34] text-xs"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 8 -->
+                <div class="game-card bg-white rounded-xl overflow-hidden cursor-pointer"
+                     data-src="https://html5.gamemonetize.co/73gtxpfmu8jwdvdfs76vitskhoijp8hl/"
+                     data-categories="popular adventure">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://img.gamemonetize.com/73gtxpfmu8jwdvdfs76vitskhoijp8hl/512x384.jpg"
+                             alt="Baby Taylor Fashion" class="w-full h-full object-cover game-image">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-800 truncate">Draw Bridge Puzzle: Brain Game</h3>
+                        <div class="flex justify-between items-center mt-2">
+                            <span class="text-gray-500 text-sm">Puzzle</span>
+                            <div class="flex items-center">
+                                <span class="text-[#9F7A34] text-sm font-medium mr-1">4.8</span>
+                                <i class="fas fa-star text-[#9F7A34] text-xs"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+<!--
+            <div class="text-center mt-12">
+                <button class="bg-[#9F7A34] hover:bg-[#8A6B2F] text-white font-semibold py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg">
+                    Load More Games
+                    <i class="fas fa-chevron-down ml-2"></i>
+                </button>
+            </div>
+-->		
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-16 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <img src="Affichage Image.jpg" 
+                         alt="Moroccan craftsmanship" 
+                         class="w-full h-auto rounded-xl shadow-lg">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-800 mb-4">Crafted with Moroccan Excellence</h2>
+                    <div class="w-24 h-1 bg-[#9F7A34] mb-6"></div>
+                    <p class="text-gray-600 mb-4">
+                     At Atlas Games, a branch of Atlas Studio, we blend authentic Moroccan art with the latest game development technologies to deliver unique browser gaming experiences. Our team of passionate developers carefully crafts each game.
+                    </p>
+  
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex items-center">
+                            <div class="bg-[#9F7A34] bg-opacity-10 p-3 rounded-full mr-3">
+                                <i class="fas fa-medal text-[#9F7A34] text-xl"></i>
+                            </div>
+                            <span class="font-medium text-gray-800">Premium Quality</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-[#9F7A34] bg-opacity-10 p-3 rounded-full mr-3">
+                                <i class="fas fa-globe text-[#9F7A34] text-xl"></i>
+                            </div>
+                            <span class="font-medium text-gray-800">Games for All Browsers</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-[#9F7A34] bg-opacity-10 p-3 rounded-full mr-3">
+                                <i class="fas fa-heart text-[#9F7A34] text-xl"></i>
+                            </div>
+                            <span class="font-medium text-gray-800">Passionate Team</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Game Container (hidden by default) -->
+    <div id="game-container" class="game-container">
+        <iframe id="game-frame" class="game-frame" scrolling="none" frameborder="0"></iframe>
+        <button id="quit-game" class="mt-6 bg-red-500 hover:bg-red-600 text-white px-6 py-3 rounded-lg transition font-medium shadow-lg">
+            <i class="fas fa-times mr-2"></i> Quit Game
+        </button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 px-6 footer-pattern">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <img src="AtlaStudio.png" alt="AtlasGames Logo" class="h-10 mb-4">
+                    <p class="text-gray-400 mb-4">
+                      AtlasGames is a premium browser gaming platform based in Morocco, offering world-class gaming experiences inspired by our rich cultural heritage.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Games</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">About Us</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Careers</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Legal</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Terms of Service</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Cookie Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500 text-sm">
+                © 2023 AtlasGames. Made in Morocco with passion. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Game play functionality
+        const gameCards = document.querySelectorAll('.game-card');
+        const gameContainer = document.getElementById('game-container');
+        const gameFrame = document.getElementById('game-frame');
+        const quitButton = document.getElementById('quit-game');
+        
+        gameCards.forEach(card => {
+            card.addEventListener('click', function() {
+                const gameSrc = this.getAttribute('data-src');
+                gameFrame.src = gameSrc;
+                gameContainer.style.display = 'flex';
+                document.body.style.overflow = 'hidden';
+            });
+        });
+        
+        quitButton.addEventListener('click', function() {
+            gameFrame.src = '';
+            gameContainer.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        });
+        
+        // Close game when clicking outside
+        gameContainer.addEventListener('click', function(e) {
+            if (e.target === gameContainer) {
+                gameFrame.src = '';
+                gameContainer.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Category filtering
+        const categoryBtns = document.querySelectorAll('.category-btn');
+        const allGames = document.querySelectorAll('.game-card');
+
+        categoryBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                // Update active state
+                categoryBtns.forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                
+                const category = this.getAttribute('data-category');
+                
+                // Filter games
+                allGames.forEach(game => {
+                    const gameCategories = game.getAttribute('data-categories');
+                    
+                    if (category === 'all' || gameCategories.includes(category)) {
+                        game.style.display = 'block';
+                    } else {
+                        game.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

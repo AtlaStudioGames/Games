@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlas Games Moroccan Made</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Almarai:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <style>
+        :root {
+            --moroccan-blue: #1E4D6B;
+            --moroccan-red: #C1272D;
+            --gold: #D4AF37;
+            --dark-gold: #9F7A34;
+            --light-sand: #F5E7D6;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Modern Moroccan Navbar -->
+    <custom-navbar></custom-navbar>
+
+    <!-- Hero Section with Moroccan Zellige Pattern -->
+    <section class="relative h-screen w-full overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-[var(--moroccan-blue)] to-[var(--moroccan-red)] opacity-90 z-0">
+            <div class="absolute inset-0 z-10 opacity-20" style="background-image: url('https://www.transparenttextures.com/patterns/morocco-blue.png');"></div>
+        </div>
+        
+        <div class="relative z-20 h-full flex flex-col justify-center items-center text-center px-6 text-white">
+            <img src="AtlaStudio.png" alt="Atlas Studio Logo" class="w-48 mb-8 filter drop-shadow-lg">
+            
+            <h1 class="text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight drop-shadow-lg font-almarai">
+                Moroccan <span class="text-[var(--gold)]">Game</span> Craft
+            </h1>
+            <p class="text-xl sm:text-2xl md:text-3xl font-light mt-6 max-w-2xl leading-relaxed">
+                Where traditional artistry meets modern gaming
+            </p>
+            
+            <div class="mt-12 flex gap-4">
+                <a href="#games" class="bg-[var(--gold)] hover:bg-[var(--dark-gold)] text-white font-semibold py-4 px-10 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg flex items-center">
+                    <span>Explore Games</span>
+                    <i class="fas fa-chevron-down ml-3 text-sm"></i>
+                </a>
+                <a href="#about" class="border-2 border-white hover:bg-white hover:text-[var(--moroccan-blue)] text-white font-semibold py-4 px-10 rounded-full transition-all duration-300 transform hover:scale-105 flex items-center">
+                    <span>Our Story</span>
+                </a>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-0 left-0 w-full h-16 bg-gradient-to-t from-[var(--moroccan-blue)] to-transparent z-30"></div>
+    </section>
+
+    <!-- Featured Games Marquee -->
+    <div class="bg-[var(--moroccan-blue)] py-4 overflow-hidden">
+        <div class="marquee flex whitespace-nowrap">
+            <div class="marquee-content flex items-center space-x-8">
+                <span class="text-white font-medium">NEW RELEASES</span>
+                <span class="text-[var(--gold)]">•</span>
+                <span class="text-white">Tumble Boat</span>
+                <span class="text-[var(--gold)]">•</span>
+                <span class="text-white">Tile Connect Club</span>
+                <span class="text-[var(--gold)]">•</span>
+                <span class="text-white">Geometry Dash</span>
+                <span class="text-[var(--gold)]">•</span>
+                <span class="text-white">Crazy Bus Car Jam</span>
+                <span class="text-[var(--gold)]">•</span>
+                <span class="text-white">Stickman Rescue</span>
+            </div>
+            <div class="marquee-content flex items-center space-x-8" aria-hidden="true">
+                <span class="text-white font-medium">NEW RELEASES</span>
+                <span class="text-[var(--gold)]">•</span>
+                <span class="text-white">Tumble Boat</span>
+                <span class="text-[var(--gold)]">•</span>
+                <span class="text-white">Tile Connect Club</span>
+                <span class="text-[var(--gold)]">•</span>
+                <span class="text-white">Geometry Dash</span>
+                <span class="text-[var(--gold)]">•</span>
+                <span class="text-white">Crazy Bus Car Jam</span>
+                <span class="text-[var(--gold)]">•</span>
+                <span class="text-white">Stickman Rescue</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Games Section -->
+    <section id="games" class="py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-bold text-[var(--moroccan-blue)] mb-4 relative inline-block">
+                    <span class="relative z-10 px-4">Our Game Collection</span>
+                    <span class="absolute w-full h-4 bg-[var(--gold)] opacity-30 bottom-0 left-0 z-0"></span>
+                </h2>
+                <p class="text-gray-600 mt-6 max-w-2xl mx-auto text-lg">
+                    Handpicked selection of premium browser games with a Moroccan touch
+                </p>
+            </div>
+
+            <!-- Games Grid -->
+            <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+                <!-- Game Card 1 -->
+                <div class="game-card bg-white rounded-2xl overflow-hidden cursor-pointer shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2"
+                     data-src="https://html5.gamemonetize.co/7hb99cxugmjrazfqlythunduyx1ciek9/">
+                    <div class="relative overflow-hidden h-60">
+                        <img src="https://img.gamemonetize.com/7hb99cxugmjrazfqlythunduyx1ciek9/512x384.jpg"
+                             alt="Runner Coaster Race" class="w-full h-full object-cover game-image transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <button class="play-btn bg-[var(--gold)] hover:bg-[var(--dark-gold)] text-white font-semibold py-2 px-6 rounded-full transition-all">
+                                Play Now <i class="fas fa-play ml-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-bold text-lg text-gray-800">Tumble Boat</h3>
+                            <span class="bg-[var(--moroccan-blue)] text-white text-xs font-bold px-2 py-1 rounded">
+                                NEW
+                            </span>
+                        </div>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="text-gray-500 text-sm">Hyper Casual</span>
+                            <div class="flex items-center bg-[var(--light-sand)] px-2 py-1 rounded-full">
+                                <span class="text-[var(--dark-gold)] text-sm font-medium mr-1">4.9</span>
+                                <i class="fas fa-star text-[var(--gold)] text-xs"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 2 -->
+                <div class="game-card bg-white rounded-2xl overflow-hidden cursor-pointer shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2"
+                     data-src="https://html5.gamemonetize.co/oji90grq85kk23u71w8sw9hetafysnvd/">
+                    <div class="relative overflow-hidden h-60">
+                        <img src="https://img.gamemonetize.com/oji90grq85kk23u71w8sw9hetafysnvd/512x384.jpg"
+                             alt="Epic Adventure" class="w-full h-full object-cover game-image transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <button class="play-btn bg-[var(--gold)] hover:bg-[var(--dark-gold)] text-white font-semibold py-2 px-6 rounded-full transition-all">
+                                Play Now <i class="fas fa-play ml-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-bold text-lg text-gray-800">Tile Connect Club</h3>
+                            <span class="bg-[var(--moroccan-red)] text-white text-xs font-bold px-2 py-1 rounded">
+                                HOT
+                            </span>
+                        </div>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="text-gray-500 text-sm">Puzzle</span>
+                            <div class="flex items-center bg-[var(--light-sand)] px-2 py-1 rounded-full">
+                                <span class="text-[var(--dark-gold)] text-sm font-medium mr-1">4.4</span>
+                                <i class="fas fa-star text-[var(--gold)] text-xs"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 3 -->
+                <div class="game-card bg-white rounded-2xl overflow-hidden cursor-pointer shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2"
+                     data-src="https://html5.gamemonetize.co/m84en44qjczb1b5846pzll223s40kar7/">
+                    <div class="relative overflow-hidden h-60">
+                        <img src="https://img.gamemonetize.com/m84en44qjczb1b5846pzll223s40kar7/512x384.jpg"
+                             alt="Thief Puzzle Online" class="w-full h-full object-cover game-image transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <button class="play-btn bg-[var(--gold)] hover:bg-[var(--dark-gold)] text-white font-semibold py-2 px-6 rounded-full transition-all">
+                                Play Now <i class="fas fa-play ml-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-bold text-lg text-gray-800">Geometry Dash</h3>
+                            <span class="bg-[var(--moroccan-blue)] text-white text-xs font-bold px-2 py-1 rounded">
+                                POPULAR
+                            </span>
+                        </div>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="text-gray-500 text-sm">Casual</span>
+                            <div class="flex items-center bg-[var(--light-sand)] px-2 py-1 rounded-full">
+                                <span class="text-[var(--dark-gold)] text-sm font-medium mr-1">5.0</span>
+                                <i class="fas fa-star text-[var(--gold)] text-xs"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 4 -->
+                <div class="game-card bg-white rounded-2xl overflow-hidden cursor-pointer shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2"
+                     data-src="https://html5.gamemonetize.co/pl9yv2ibfwmnm2crsu9a0tz401s1vqzz/">
+                    <div class="relative overflow-hidden h-60">
+                        <img src="https://img.gamemonetize.com/pl9yv2ibfwmnm2crsu9a0tz401s1vqzz/512x384.jpg"
+                             alt="Rally Point 3" class="w-full h-full object-cover game-image transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <button class="play-btn bg-[var(--gold)] hover:bg-[var(--dark-gold)] text-white font-semibold py-2 px-6 rounded-full transition-all">
+                                Play Now <i class="fas fa-play ml-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-bold text-lg text-gray-800">Crazy Bus Car Jam</h3>
+                            <span class="bg-[var(--moroccan-blue)] text-white text-xs font-bold px-2 py-1 rounded">
+                                NEW
+                            </span>
+                        </div>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="text-gray-500 text-sm">Hyper Casual</span>
+                            <div class="flex items-center bg-[var(--light-sand)] px-2 py-1 rounded-full">
+                                <span class="text-[var(--dark-gold)] text-sm font-medium mr-1">4.8</span>
+                                <i class="fas fa-star text-[var(--gold)] text-xs"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-16">
+                <button class="view-more-btn bg-white border-2 border-[var(--moroccan-blue)] hover:bg-[var(--moroccan-blue)] text-[var(--moroccan-blue)] hover:text-white font-semibold py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg flex items-center mx-auto">
+                    View All Games <i class="fas fa-chevron-down ml-3 animate-bounce"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section with Moroccan Patterns -->
+    <section id="about" class="py-20 px-6 bg-[var(--light-sand)] relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-[var(--gold)] opacity-10 rounded-full -mr-32 -mt-32"></div>
+        <div class="absolute bottom-0 left-0 w-64 h-64 bg-[var(--moroccan-red)] opacity-10 rounded-full -ml-32 -mb-32"></div>
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2">
+                    <img src="Affichage Image.jpg" 
+                         alt="Moroccan craftsmanship" 
+                         class="w-full h-auto rounded-2xl shadow-2xl border-4 border-white transform rotate-1 hover:rotate-0 transition-transform duration-500">
+                </div>
+                <div class="lg:w-1/2">
+                    <h2 class="text-4xl sm:text-5xl font-bold text-[var(--moroccan-blue)] mb-6">
+                        <span class="border-b-4 border-[var(--gold)] pb-2">Our Moroccan</span> Heritage
+                    </h2>
+                    <p class="text-gray-700 mb-6 text-lg leading-relaxed">
+                        At Atlas Games, we blend the vibrant colors, intricate patterns, and rich storytelling traditions of Morocco with cutting-edge game development. Each game is a digital masterpiece that reflects our cultural roots while delivering globally appealing experiences.
+                    </p>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="flex items-start">
+                            <div class="bg-white p-3 rounded-full shadow-md mr-4">
+                                <i class="fas fa-palette text-[var(--gold)] text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-[var(--moroccan-blue)]">Artistic Design</h4>
+                                <p class="text-gray-600 text-sm mt-1">Inspired by Moroccan zellige and arabesque</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-white p-3 rounded-full shadow-md mr-4">
+                                <i class="fas fa-globe-africa text-[var(--moroccan-red)] text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-[var(--moroccan-blue)]">Global Reach</h4>
+                                <p class="text-gray-600 text-sm mt-1">Playable on any device worldwide</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-white p-3 rounded-full shadow-md mr-4">
+                                <i class="fas fa-heart text-[var(--moroccan-red)] text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-[var(--moroccan-blue)]">Passion Driven</h4>
+                                <p class="text-gray-600 text-sm mt-1">Created by a team of Moroccan enthusiasts</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-white p-3 rounded-full shadow-md mr-4">
+                                <i class="fas fa-medal text-[var(--gold)] text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-[var(--moroccan-blue)]">Premium Quality</h4>
+                                <p class="text-gray-600 text-sm mt-1">Meticulously crafted gaming experiences</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="mt-8 bg-[var(--moroccan-blue)] hover:bg-[var(--moroccan-red)] text-white font-semibold py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg flex items-center">
+                        Learn Our Story <i class="fas fa-arrow-right ml-3"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-16 px-6 bg-[var(--moroccan-blue)] relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10" style="background-image: url('https://www.transparenttextures.com/patterns/morocco.png');"></div>
+        <div class="max-w-4xl mx-auto relative z-10 text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Stay Updated</h2>
+            <p class="text-gray-200 mb-8 max-w-2xl mx-auto">
+                Subscribe to our newsletter for new game releases, updates, and exclusive Moroccan gaming content
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-3 max-w-lg mx-auto">
+                <input type="email" placeholder="Your email address" class="flex-grow px-5 py-3 rounded-full focus:outline-none focus:ring-2 focus:ring-[var(--gold)]">
+                <button class="bg-[var(--gold)] hover:bg-[var(--dark-gold)] text-white font-semibold py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg whitespace-nowrap">
+                    Subscribe Now
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Game Container (hidden by default) -->
+    <div id="game-container" class="game-container fixed inset-0 bg-black/95 z-50 hidden flex-col items-center justify-center p-4">
+        <div class="relative w-full max-w-6xl h-5/6">
+            <iframe id="game-frame" class="w-full h-full rounded-xl border-4 border-[var(--gold)]" frameborder="0"></iframe>
+            <button id="quit-game" class="absolute -top-4 -right-4 bg-[var(--moroccan-red)] hover:bg-red-700 text-white w-10 h-10 rounded-full flex items-center justify-center shadow-xl transition-transform hover:scale-110">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <button class="mt-8 bg-[var(--moroccan-red)] hover:bg-red-700 text-white font-semibold py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg flex items-center">
+            <i class="fas fa-times mr-2"></i> Exit Game
+        </button>
+    </div>
+
+    <!-- Modern Moroccan Footer -->
+    <custom-footer></custom-footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize feather icons
+        document.addEventListener('DOMContentLoaded', function() {
+            if (window.feather) {
+                feather.replace();
+            }
+            
+            // Marquee animation
+            const marquee = document.querySelector('.marquee');
+            if (marquee) {
+                marquee.innerHTML += marquee.innerHTML; // Duplicate content for seamless loop
+            }
+        });
+    </script>
+</body>
+</html>
